@@ -3,8 +3,8 @@ id: perada
 short: "PerAda"
 name: "PerAda Workshop on Pervasive Adaptation"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/PerAda_atlas
-site: https://zebozebo702.github.io/PerAda_atlas/
+repo: https://github.com/ATLAS-science/PerAda_atlas
+site: https://atlas-science.github.io/PerAda_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at the PerAda Workshop on Pervasive Adaptation (PerAda):
   a workshop on computers that are everywhere around us and adapt to us. The European project PerAda held it with SASO in 2008 and 2010, with the AISB convention in Edinburgh in 2009, and once on its own in Sydney (December 2010, the Workshop on User-Centric Pervasive Adaptive Systems, UCPA).

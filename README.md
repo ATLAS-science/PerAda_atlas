@@ -1,6 +1,6 @@
 # PerAda Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/PerAda_atlas/**
+**Open the atlas: https://atlas-science.github.io/PerAda_atlas/**
 
 A map of the people of **the PerAda Workshop on Pervasive Adaptation (PerAda)**: a workshop on computers that are everywhere around us and adapt to us.
 
