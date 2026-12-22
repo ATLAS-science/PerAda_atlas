@@ -1,0 +1,31 @@
+# One row per programme item of PerAda. Read by tools/import_items.py. edition: the year (2010b = the second edition of 2010).
+edition	kind	title	people	source
+2008	paper	Social Networking for Pervasive Adaptation	Stuart M. Allen#45/2500;Marco Conti#17/4829;Jon Crowcroft#c/JonCrowcroft;Robin Dunbar#33/1480;Pietro Liò#l/PietroLio;José Fernando Ferreira Mendes#59/5963;Refik Molva#m/RefikMolva;Andrea Passarella#01/6803;Ioannis Stavrakakis#s/IoannisStavrakakis;Roger M. Whitaker#41/3683	dblp:conf/saso/AllenCCDLMMPSW08
+2008	paper	A Case Based Reasoning Framework for Service Selection and Adaptation in Mobile Networks	Vasileios Baousis#67/4857;Konstantinos Tzannetakos#74/7635;Elias Zavitsanos#74/2666;Vassilis Spiliopoulos#48/4967;Stathes Hadjiefthymiades#39/3808	dblp:conf/saso/BaousisTZSH08
+2008	paper	Pervasive Self-Learning with Multi-modal Distributed Sensors	Nicola Bicocchi#74/7014;Marco Mamei#90/6532;Andrea Prati#p/AndreaPrati;Rita Cucchiara#c/RitaCucchiara;Franco Zambonelli#54/3140	dblp:conf/saso/BicocchiMPCZ08
+2008	paper	The Dynamics of Adaptive Networked Societies of Tiny Artefacts	Ioannis Chatzigiannakis#c/IoannisChatzigiannakis;Paul G. Spirakis#s/PaulGSpirakis	dblp:conf/saso/ChatzigiannakisS08
+2008	paper	Requirements and Concepts for Information Assurance and Pervasive Adaptation Co-design	Sadie Creese#15/4909;Michael Goldsmith#11/4544	dblp:conf/saso/CreeseG08
+2008	paper	Cooperation in Social Networks of Trust	Gualtiero Colombo#89/6497;Roger M. Whitaker#41/3683;Stuart M. Allen#45/2500	dblp:conf/saso/ColomboWA08
+2008	paper	An Adaptive On-Line Evolutionary Visual System	Marc Ebner#80/2025	dblp:conf/saso/Ebner08
+2008	paper	A New Paradigm for SpeckNets: Inspiration from Fungal Colonies	Ruth Falconer#88/7636;James Bown#93/7635;Emma Hart#95/3951;Jon Timmis#t/JonathanTimmis	dblp:conf/saso/FalconerBHT08
+2008	paper	ATRACO: Adaptive and Trusted Ambient Ecologies	Christos Goumopoulos#45/1341;Achilles Kameas#52/6015;Hani Hagras#86/6357;Victor Callaghan#39/2389;Michael Gardner#92/4032;Wolfgang Minker#60/2193;Michael Weber#02/4248-1;Yacine Bellik#83/661;Apostolos Meliones#86/2732	dblp:conf/saso/GoumopoulosKHCGMWBM08
+2008	paper	Survivability as a Complementary Operational Security Model for IT Services (position paper)	Artur Hecker#36/640;Michel Riguidel#43/4131	dblp:conf/saso/HeckerR08
+2008	paper	Adaptable Pervasive Flows - An Emerging Technology for Pervasive Adaptation	Klaus Herrmann#34/58-1;Kurt Rothermel#r/KurtRothermel;Gerd Kortuem#k/GKortuem;Naranker Dulay#70/3064	dblp:conf/saso/HerrmannRKD08
+2008	paper	A Secure Self-Organizing Sensor Network	Dan C. Marinescu#m/DanCristianMarinescu;Chen Yu#98/4839-5;Gabriela M. Marinescu#85/3698	dblp:conf/saso/MarinescuYM08
+2008	paper	A Context Aware Connected Home Platform for Pervasive Applications	Apostolos Meliones#86/2732;Dimitris Economou#54/4540;Ioannis Grammatikakis#33/7007;Achilles Kameas#52/6015;Christos Goumopoulos#45/1341	dblp:conf/saso/MelionesEGKG08
+2008	paper	An Artificial Lymph Node Architecture for Homeostasis in Collective Robotic Systems	Maizura Mokhtar#17/1528;Jon Timmis#t/JonathanTimmis;Andy M. Tyrrell#t/AMTyrrell;Ran Bi#28/5173	dblp:conf/saso/MokhtarTTB08
+2008	paper	Constructing Self-Adaptive Systems Using a KAOS Model	Hiroyuki Nakagawa#75/6845;Akihiko Ohsuga#35/2289;Shinichi Honiden#11/2522	dblp:conf/saso/NakagawaOH08
+2008	paper	A Middleware Architecture for Human-Centred Pervasive Adaptive Applications	Andreas Schroeder#s/AndreasSchroeder;Marjolein D. van der Zwaag#38/7636;Moritz Hammer#21/4733	dblp:conf/saso/SchroederZH08
+2008	paper	Evolve-Ability of the Robot Platform in the Symbrion Project	Florian Schlachter#46/7636;Eugen Meister#37/7636;Serge Kernbach#97/7086;Paul Levi#15/2915	dblp:conf/saso/SchlachterMKL08
+2008	paper	Simulating Adaptive Control in Multimedia Applications	Nikola B. Serbedzija#04/6467;Marko Ribaric#14/3590;Nikola Tomasevic#67/8634;Gilbert Beyer#98/7292	dblp:conf/saso/SerbedzijaRTB08
+2008	paper	Personal eSpace and Personal Smart Spaces	Nick K. Taylor#32/5302	dblp:conf/saso/Taylor08
+2008	paper	A Middleware Platform for Application Configuration, Adaptation and Interoperability	Aitor Uribarren#62/1715;Jorge Parra#37/4537;Rosa Iglesias#29/468;Juan Pedro Uribe#89/1029;Diego López-de-Ipiña#l/DiegoLopezdeIpina	dblp:conf/saso/UribarrenPIUL08
+2010	paper	Self-Adaptive Prototype for Seat Adaption	Gian Mario Bertolotti#98/3732;Andrea Cristiani#90/998;Remo Lombardi#22/9722;Marko Ribaric#14/3590;Nikola Tomasevic#67/8634;Mladen Stanojevic#25/6983	dblp:conf/saso/BertolottiCLRTS10
+2010	paper	Driver Drowsiness Identification by Means of Passive Techniques for Eye Detection and Tracking	Andrea Cristiani#90/998;Marco Porta#95/1972;Davide Gandini#40/9815;Gian Mario Bertolotti#98/3732;Nikola B. Serbedzija#04/6467	dblp:conf/saso/CristianiPGBS10
+2010	paper	Self-Adaptive Mutation in On-line, On-board Evolutionary Robotics	A. E. Eiben#e/AEEiben;Giorgos Karafotias#94/8570;Evert Haasdijk#03/6565	dblp:conf/saso/EibenKH10
+2010	paper	Adaptive Task Support Based on Dynamic Human State Estimation	Arjan Stuiver#45/9815;L. J. M. Mulder#64/4771;Karel A. Brookhuis#120/9781;Dick de Waard#120/9815;Chris Dijksterhuis#120/9935	dblp:conf/saso/StuiverMBWD10
+2010b	paper	Linking between Personal Smart Spaces	Sarah Gallacher#96/11294;Elizabeth Papadopoulou#86/3486;Nick Taylor#32/5302;M. Williams#;Fraser Blackmun#	https://eudl.eu/proceedings/UCPA/2010
+2010b	paper	A Smart-Phone-Based Health Management System Using a Wearable Ring-Type Pulse Sensor	Yu-Chi Wu#;Wei-Hong Hsu#;Chao-Shu Chang#;Wen-Ching Yu#23/2942;Wen-Liang Huang#55/4395;Meng-Jen Chen#	https://eudl.eu/proceedings/UCPA/2010
+2010b	paper	An Adaptive Driver Alert System Making Use of Implicit Sensing and Notification Techniques	Gilbert Beyer#98/7292;Gian Bertolotti#98/3732;Andrea Cristiani#90/998;Shadi Al Dehni#	https://eudl.eu/proceedings/UCPA/2010
+2010b	paper	Defining the Criteria for Supporting Pervasiveness in Complex Adaptive Systems	Shiva Mir#	https://eudl.eu/proceedings/UCPA/2010
+2010b	paper	User Centric Systems: Ethical Consideration	Nikola Serbedzija#04/6467	https://eudl.eu/proceedings/UCPA/2010

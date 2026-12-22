@@ -1,0 +1,8 @@
+# PerAda 2010, held with SASO 2010
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Self-Adaptive Prototype for Seat Adaption | Gian Mario Bertolotti {Gian Mario Bertolotti Dblpjixdhdc}; Andrea Cristiani {Andrea Cristiani Dblpjaxjji}; Remo Lombardi {Remo Lombardi Dblpccxjhcc}; Marko Ribaric {Marko Ribaric Dblpbexdfja}; Nikola Tomasevic {Nikola Tomasevic Dblpghxigde}; Mladen Stanojevic {Mladen Stanojevic Dblpcfxgjid}
+Driver Drowsiness Identification by Means of Passive Techniques for Eye Detection and Tracking | Andrea Cristiani {Andrea Cristiani Dblpjaxjji}; Marco Porta {Marco Porta Dblpjfxbjhc}; Davide Gandini {Davide Gandini Dblpeaxjibf}; Gian Mario Bertolotti {Gian Mario Bertolotti Dblpjixdhdc}; Nikola B. Serbedzija {Nikola B. Serbedzija Dblpaexgegh}
+Self-Adaptive Mutation in On-line, On-board Evolutionary Robotics | A. E. Eiben {A. E. Eiben Dblpexaeeiben}; Giorgos Karafotias {Giorgos Karafotias Dblpjexifha}; Evert Haasdijk {Evert Haasdijk Dblpadxgfgf}
+Adaptive Task Support Based on Dynamic Human State Estimation | Arjan Stuiver {Arjan Stuiver Dblpefxjibf}; L. J. M. Mulder {L. J. M. Mulder Dblpgexehhb}; Karel A. Brookhuis {Karel A. Brookhuis Dblpbcaxjhib}; Dick de Waard {Dick de Waard Dblpbcaxjibf}; Chris Dijksterhuis {Chris Dijksterhuis Dblpbcaxjjdf}
