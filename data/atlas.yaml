@@ -1,0 +1,21 @@
+# Settings of the PerAda atlas. Read by tools/build_atlas.py.
+id: perada
+short: "PerAda"
+name: "PerAda Workshop on Pervasive Adaptation"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/PerAda_atlas
+site: https://zebozebo702.github.io/PerAda_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at the PerAda Workshop on Pervasive Adaptation (PerAda):
+  a workshop on computers that are everywhere around us and adapt to us. The European project PerAda held it with SASO in 2008 and 2010, with the AISB convention in Edinburgh in 2009, and once on its own in Sydney (December 2010, the Workshop on User-Centric Pervasive Adaptive Systems, UCPA).
+  It has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the publishers' records.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2009, and the talks, sessions and session chairs of all years.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

@@ -1,0 +1,9 @@
+# PerAda 2010, held on its own
+# source: https://eudl.eu/proceedings/UCPA/2010 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Linking between Personal Smart Spaces | Sarah Gallacher {Sarah Gallacher Dblpjgxbbcje}; Elizabeth Papadopoulou {Elizabeth Papadopoulou Dblpigxdeig}; Nick Taylor {Nick K. Taylor Dblpdcxfdac}; M. Williams; Fraser Blackmun
+A Smart-Phone-Based Health Management System Using a Wearable Ring-Type Pulse Sensor | Yu-Chi Wu; Wei-Hong Hsu; Chao-Shu Chang; Wen-Ching Yu {Wen-Ching Yu Dblpcdxcjec}; Wen-Liang Huang {Wen-Liang Huang Dblpffxedjf}; Meng-Jen Chen
+An Adaptive Driver Alert System Making Use of Implicit Sensing and Notification Techniques | Gilbert Beyer {Gilbert Beyer Dblpjixhcjc}; Gian Bertolotti {Gian Mario Bertolotti Dblpjixdhdc}; Andrea Cristiani {Andrea Cristiani Dblpjaxjji}; Shadi Al Dehni
+Defining the Criteria for Supporting Pervasiveness in Complex Adaptive Systems | Shiva Mir
+User Centric Systems: Ethical Consideration | Nikola Serbedzija {Nikola B. Serbedzija Dblpaexgegh}

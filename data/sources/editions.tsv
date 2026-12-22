@@ -1,0 +1,6 @@
+# One row per edition of PerAda. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2008		saso	October 20-24, 2008	Venice, Italy	https://doi.org/10.1109/SASOW.2008
+2	2009		aisb	April 6-9, 2009	Edinburgh, United Kingdom	
+3	2010		saso	September 27 - October 1, 2010	Budapest, Hungary	https://doi.org/10.1109/SASOW.2010
+4	2010			December 6, 2010	Sydney, Australia	https://eudl.eu/proceedings/UCPA/2010
